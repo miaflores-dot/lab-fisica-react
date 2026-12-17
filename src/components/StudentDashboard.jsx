@@ -57,7 +57,7 @@ export default function StudentDashboard({ currentUser }) {
     if (hwFile) formData.append('file', hwFile);
 
     try {
-      const res = await fetch('http://localhost:3000/api/submissions', {
+      const res = await fetch('https://lab-fisica-ujcv.onrender.com/api/submissions', {
         method: 'POST',
         body: formData,
       });
